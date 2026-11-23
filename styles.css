@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+body {
+    padding-left: 50px;
+    max-height: 1440px;
+}
+
+
+header {
+    background-color: brown;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.first-block {
+    padding-left: 50px;
+
+}
