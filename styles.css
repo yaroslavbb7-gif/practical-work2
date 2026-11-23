@@ -7,11 +7,11 @@
 body {
     padding-left: 50px;
     max-height: 1440px;
+    background-color: #596aff;
 }
 
 
 header {
-    background-color: brown;
     font-family: 'Courier New', Courier, monospace;
 }
 
