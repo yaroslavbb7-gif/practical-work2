@@ -1,21 +1,45 @@
 * {
     margin: 0;
     padding: 0;
-    display: flex;
+    font-family: Arial;
+    list-style: none;
 }
 
 body {
-    padding-left: 50px;
     max-height: 1440px;
-    background-color: #596aff;
+    background-color: #dddddd;
 }
 
-
 header {
-    font-family: 'Courier New', Courier, monospace;
+    background-color: #1a204e;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 0 5px black;    
+}
+
+.main-container {   
+    height: 1080px;
 }
 
 .first-block {
-    padding-left: 50px;
-
+    padding-left: 2%;
+    color: white;
 }
+
+h2 {
+    color:#3d97ff;
+    margin-bottom: 10px; 
+}
+
+.pad-out {
+    padding-left: 2%;
+    line-height: 170%;
+}
+
+.block {
+    margin: 2% 10% 0;
+    padding-left: 1%;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 5px black;
+}
+
