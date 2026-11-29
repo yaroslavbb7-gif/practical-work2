@@ -1,7 +1,11 @@
-const button = document.querySelector("button");
+const button = document.getElementById("js-button");
 
-    button.getElementById("js-button").addEventListener("click", (event) =>
+    button.addEventListener("click", (event) =>
     {
-        button.textContent = "ok";
+        button.textContent = "Застосунок JS - Працює";
+        console.log("застосунок javascript працює успішно!")
+        setTimeout(() =>{
+            button.textContent = "Перевірити роботу JavaScript"
+        }, 1000);
     }
 );

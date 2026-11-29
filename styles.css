@@ -43,8 +43,17 @@ h2 {
         box-shadow: 0 0 5px black;
 }
 
+button {
+    padding: 15px;
+    background-color: #1a204e;
+    color: white;  
+    border-radius: 10px;
+    border: none;
+        box-shadow: 0 0 5px black;    
+}
+
 button:hover {
-    background-color: aqua;
+    background-color: #3d97ff;
 }
 
 footer {
